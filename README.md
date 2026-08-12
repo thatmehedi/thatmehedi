@@ -1,20 +1,25 @@
 # Hi, I'm Mehedi Hasan 👋
 
-I'm a Computer Science student who is learning to code and building my programming skills step by step.
+I'm a Computer Science student who has worked with C and C++ and is continuing to build my programming skills.
 
 ## About me
 
-- 🌱 Currently learning **C**, **C++**, **JavaScript**, **Django**, and **machine learning**
+- 💻 I have worked with **C** and **C++**
+- 🌱 Currently learning **JavaScript**, **Python**, **Django**, and **NestJS**
 - 🛠️ I enjoy turning ideas into useful projects
 - 📫 Reach me through GitHub or add your email and social links below
 
-## Tech stack
+## Technologies I have worked with
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+## Currently learning
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 
 ## Featured projects
 
